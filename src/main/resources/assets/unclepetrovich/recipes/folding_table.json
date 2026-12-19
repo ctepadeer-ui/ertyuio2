@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PPP",
+    "S S",
+    "C C"
+  ],
+  "key": {
+    "P": {
+      "item": "minecraft:planks"
+    },
+    "S": {
+      "item": "minecraft:stick"
+    },
+    "C": {
+      "item": "unclepetrovich:metal_bolt"
+    }
+  },
+  "result": {
+    "item": "unclepetrovich:folding_table",
+    "count": 1
+  }
+}

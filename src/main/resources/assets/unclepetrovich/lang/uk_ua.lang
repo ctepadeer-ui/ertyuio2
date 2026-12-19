@@ -1,0 +1,77 @@
+itemGroup.unclepetrovich=Дядя Петрович: Гаражний Апокаліпсис
+
+entity.unclepetrovich.petrovich.name=Дядя Петрович
+entity.unclepetrovich.uncle_misha.name=Дядя Міша
+entity.unclepetrovich.mutant_mosquito.name=Гаражний Комар-Мутант
+entity.unclepetrovich.empty_bottle.name=Порожня пляшка
+entity.unclepetrovich.slipper.name=Тапок Петровича
+entity.unclepetrovich.orbital_beam.name=Орбітальний промінь
+
+tile.unclepetrovich.garage_grill.name=Гаражний Мангал
+
+item.unclepetrovich.chekushka_basic.name=Проста Чекушка 67°
+item.unclepetrovich.chekushka_upgraded.name=Прокачана Чекушка 67°
+item.unclepetrovich.chekushka_peak.name=Пікова Чекушка «Абсолют 67°»
+item.unclepetrovich.wrench_32.name=Розвідний ключ на 32
+item.unclepetrovich.petrovich_slipper.name=Тапок Петровича
+item.unclepetrovich.avoska_bag.name=Авоська нескінченності
+item.unclepetrovich.abibas_helmet.name=Кепка «Абібас»
+item.unclepetrovich.abibas_chestplate.name=Олімпійка «Абібас»
+item.unclepetrovich.abibas_leggings.name=Спортивки «Абібас»
+item.unclepetrovich.abibas_boots.name=Кросівки «Абібас»
+item.unclepetrovich.pickled_cucumber.name=Маринований огірок
+item.unclepetrovich.salo_garlic.name=Сало з часником
+item.unclepetrovich.kholodets.name=Холодець
+item.unclepetrovich.petrovich_shashlik.name=Шашлик Петровича
+item.unclepetrovich.metal_bolt.name=Металевий болт
+item.unclepetrovich.garage_heart.name=Серце Гаража
+item.unclepetrovich.folding_table.name=Розкладний столик
+item.unclepetrovich.greasy_cards.name=Колода засмальцьованих карт
+item.unclepetrovich.welding_gun.name=Зварювальний апарат
+item.unclepetrovich.zhiguli_keys.name=Ключі від жигуля
+item.unclepetrovich.dashboard_icon.name=Ікона на торпеду
+
+container.unclepetrovich.avoska=Авоська нескінченності
+container.unclepetrovich.garage_grill=Гаражний Мангал
+container.unclepetrovich.card_game=Стіл Дяді Міші (21 очко)
+
+gui.unclepetrovich.card.bet=Зробити ставку і роздати
+gui.unclepetrovich.card.hit=Взяти карту
+gui.unclepetrovich.card.stand=Досить / Відкритись
+gui.unclepetrovich.card.player=Ви
+gui.unclepetrovich.card.misha=Міша
+gui.unclepetrovich.card.waiting=Поклади будь-який предмет у слот ставки!
+gui.unclepetrovich.card.playing=Партія в 21 очко...
+gui.unclepetrovich.card.win=ПЕРЕМОГА! Ставку подвоєно (х2)!
+gui.unclepetrovich.card.lose=ПРОГРАШ! Дядя Міша забрав ставку.
+gui.unclepetrovich.card.draw=НІЧИЯ! Ставку повернуто.
+gui.unclepetrovich.card.no_bet=Спочатку поклади предмет у слот ставки!
+
+tooltip.unclepetrovich.chekushka_basic=Залишилось ковтків: %d/%d
+tooltip.unclepetrovich.chekushka_upgraded=Пасивно: імунітет до отрути й вогню. ПКМ: ударна хвиля.
+tooltip.unclepetrovich.chekushka_peak.mode=Активний режим: %s
+tooltip.unclepetrovich.chekushka_peak.hint=Shift + ПКМ для зміни режиму
+tooltip.unclepetrovich.chekushka_peak.saved=Точка: X:%d Y:%d Z:%d (Вимір %d, ХП %.1f)
+tooltip.unclepetrovich.dashboard_icon=Рятує від смерті в інвентарі. Зарядів: %d/%d
+tooltip.unclepetrovich.welding_gun=Затисніть ПКМ для зварювального променя (вугілля/редстоун)
+tooltip.unclepetrovich.zhiguli_keys=ПКМ: ривок уперед на 25 блоків!
+tooltip.unclepetrovich.greasy_cards=ПКМ: витягнути випадкову карту
+tooltip.unclepetrovich.folding_table=ПКМ по блоку — прикликати Дядю Мішу
+
+mode.unclepetrovich.teleport=Миттєвий перекур (Телепорт)
+mode.unclepetrovich.timestop=Застиглий момент (Справжня зупинка часу)
+mode.unclepetrovich.rewind=Відкат у вчора (Перемотка)
+mode.unclepetrovich.orbital=Привіт із космосу (Орбітальна пушка)
+
+message.unclepetrovich.point_saved=Точку збережено
+message.unclepetrovich.point_restored=Ви повернулись на збережену точку!
+message.unclepetrovich.wrong_dim=Збережена точка в іншому вимірі!
+message.unclepetrovich.orbital_locked=Орбітальний удар наведено! Удар через 3 секунди!
+message.unclepetrovich.boss_spawn=Дядя Петрович вийшов із гаража!
+message.unclepetrovich.boss_phase2=Дядя Петрович активував ауру «Перегар»!
+message.unclepetrovich.boss_phase3=Дядя Петрович у люті! Остерігайся спини!
+message.unclepetrovich.timestop_start=ЧАС ЗУПИНЕНО на 8 секунд!
+message.unclepetrovich.timestop_end=Час пішов! Накопичену шкоду вивільнено!
+message.unclepetrovich.icon_saved=Ікона на торпеді врятувала вам життя!
+message.unclepetrovich.card_draw=Витягнуто карту: %s!
+message.unclepetrovich.no_fuel=Потрібне вугілля або редстоун!

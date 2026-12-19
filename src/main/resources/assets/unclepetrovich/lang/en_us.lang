@@ -1,0 +1,77 @@
+itemGroup.unclepetrovich=Uncle Petrovich: Garage Apocalypse
+
+entity.unclepetrovich.petrovich.name=Uncle Petrovich
+entity.unclepetrovich.uncle_misha.name=Uncle Misha
+entity.unclepetrovich.mutant_mosquito.name=Mutant Garage Mosquito
+entity.unclepetrovich.empty_bottle.name=Empty Bottle
+entity.unclepetrovich.slipper.name=Petrovich's Slipper
+entity.unclepetrovich.orbital_beam.name=Orbital Beam
+
+tile.unclepetrovich.garage_grill.name=Garage Grill
+
+item.unclepetrovich.chekushka_basic.name=Basic Chekushka 67°
+item.unclepetrovich.chekushka_upgraded.name=Upgraded Chekushka 67°
+item.unclepetrovich.chekushka_peak.name=Peak Chekushka "Absolute 67°"
+item.unclepetrovich.wrench_32.name=32mm Adjustable Wrench
+item.unclepetrovich.petrovich_slipper.name=Petrovich's Slipper
+item.unclepetrovich.avoska_bag.name=Avoska of Infinity
+item.unclepetrovich.abibas_helmet.name=Abibas Tracksuit Cap
+item.unclepetrovich.abibas_chestplate.name=Abibas Tracksuit Jacket
+item.unclepetrovich.abibas_leggings.name=Abibas Tracksuit Pants
+item.unclepetrovich.abibas_boots.name=Abibas Tracksuit Sneakers
+item.unclepetrovich.pickled_cucumber.name=Pickled Cucumber
+item.unclepetrovich.salo_garlic.name=Salo with Garlic
+item.unclepetrovich.kholodets.name=Kholodets
+item.unclepetrovich.petrovich_shashlik.name=Petrovich's Shashlik
+item.unclepetrovich.metal_bolt.name=Metal Bolt
+item.unclepetrovich.garage_heart.name=Garage Heart
+item.unclepetrovich.folding_table.name=Folding Table (Summon Uncle Misha)
+item.unclepetrovich.greasy_cards.name=Deck of Greasy Cards
+item.unclepetrovich.welding_gun.name=Welding Gun
+item.unclepetrovich.zhiguli_keys.name=Zhiguli Keys
+item.unclepetrovich.dashboard_icon.name=Dashboard Icon
+
+container.unclepetrovich.avoska=Avoska of Infinity
+container.unclepetrovich.garage_grill=Garage Grill
+container.unclepetrovich.card_game=Uncle Misha's Card Table (21)
+
+gui.unclepetrovich.card.bet=Place Bet & Deal
+gui.unclepetrovich.card.hit=Hit
+gui.unclepetrovich.card.stand=Stand
+gui.unclepetrovich.card.player=You
+gui.unclepetrovich.card.misha=Misha
+gui.unclepetrovich.card.waiting=Put any item in the bet slot!
+gui.unclepetrovich.card.playing=Playing 21 Blackjack...
+gui.unclepetrovich.card.win=You WIN! Bet doubled (x2)!
+gui.unclepetrovich.card.lose=You LOST! Misha keeps your bet.
+gui.unclepetrovich.card.draw=DRAW! Bet returned.
+gui.unclepetrovich.card.no_bet=Place an item in the bet slot first!
+
+tooltip.unclepetrovich.chekushka_basic=Sips left: %d/%d
+tooltip.unclepetrovich.chekushka_upgraded=Passive: Poison & Fire immunity. Right-click: Shockwave.
+tooltip.unclepetrovich.chekushka_peak.mode=Active Mode: %s
+tooltip.unclepetrovich.chekushka_peak.hint=Shift + Right-click to switch mode
+tooltip.unclepetrovich.chekushka_peak.saved=Saved point: X:%d Y:%d Z:%d (Dim %d, HP %.1f)
+tooltip.unclepetrovich.dashboard_icon=Saves you from death. Charges: %d/%d
+tooltip.unclepetrovich.welding_gun=Hold Right-click to weld enemies (uses Coal or Redstone)
+tooltip.unclepetrovich.zhiguli_keys=Right-click: Dash forward 25 blocks!
+tooltip.unclepetrovich.greasy_cards=Right-click: Draw a random card for a buff or debuff!
+tooltip.unclepetrovich.folding_table=Right-click block to summon Uncle Misha
+
+mode.unclepetrovich.teleport=Instant Smoke Break (Teleport)
+mode.unclepetrovich.timestop=True Time Stop (40m / 8s Stasis)
+mode.unclepetrovich.rewind=Rollback to Yesterday (Rewind)
+mode.unclepetrovich.orbital=Orbital Cannon (120m / 3s Beam)
+
+message.unclepetrovich.point_saved=Point saved!
+message.unclepetrovich.point_restored=Returned to saved point!
+message.unclepetrovich.wrong_dim=Saved point is in another dimension!
+message.unclepetrovich.orbital_locked=Orbital strike locked! Impact in 3 seconds!
+message.unclepetrovich.boss_spawn=Uncle Petrovich has emerged from the garage!
+message.unclepetrovich.boss_phase2=Uncle Petrovich activated Hangover Aura!
+message.unclepetrovich.boss_phase3=Uncle Petrovich is furious! Watch your back!
+message.unclepetrovich.timestop_start=TIME STOPPED! 8 seconds of stasis!
+message.unclepetrovich.timestop_end=Time resumes! All stasis damage unleashed!
+message.unclepetrovich.icon_saved=The Dashboard Icon saved your life!
+message.unclepetrovich.card_draw=Drew %s!
+message.unclepetrovich.no_fuel=Need Coal or Redstone to weld!

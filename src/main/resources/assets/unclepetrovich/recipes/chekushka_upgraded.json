@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "unclepetrovich:chekushka_basic"
+    },
+    {
+      "item": "unclepetrovich:metal_bolt"
+    },
+    {
+      "item": "unclepetrovich:pickled_cucumber"
+    }
+  ],
+  "result": {
+    "item": "unclepetrovich:chekushka_upgraded",
+    "count": 1
+  }
+}

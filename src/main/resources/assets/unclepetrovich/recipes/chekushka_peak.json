@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "unclepetrovich:chekushka_upgraded"
+    },
+    {
+      "item": "unclepetrovich:garage_heart"
+    },
+    {
+      "item": "minecraft:nether_star"
+    }
+  ],
+  "result": {
+    "item": "unclepetrovich:chekushka_peak",
+    "count": 1
+  }
+}

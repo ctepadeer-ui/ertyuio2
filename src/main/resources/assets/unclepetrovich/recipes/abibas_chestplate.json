@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "B B",
+    "BWB",
+    "BBB"
+  ],
+  "key": {
+    "B": {
+      "item": "minecraft:wool",
+      "data": 15
+    },
+    "W": {
+      "item": "minecraft:wool",
+      "data": 0
+    }
+  },
+  "result": {
+    "item": "unclepetrovich:abibas_chestplate",
+    "count": 1
+  }
+}
