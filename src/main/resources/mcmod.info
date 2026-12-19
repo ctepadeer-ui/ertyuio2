@@ -1,0 +1,18 @@
+[
+  {
+    "modid": "unclepetrovich",
+    "name": "Uncle Petrovich: Garage Apocalypse",
+    "description": "Face Uncle Petrovich, play 21 Blackjack with Uncle Misha for any item, freeze time with stasis damage, fire an orbital cannon, grill shashlik, and survive the garage apocalypse!",
+    "version": "2.0.0",
+    "mcversion": "1.12.2",
+    "url": "",
+    "updateUrl": "",
+    "authorList": [
+      "Petrovich"
+    ],
+    "credits": "Built for Minecraft Forge 1.12.2",
+    "logoFile": "",
+    "screenshots": [],
+    "dependencies": []
+  }
+]
