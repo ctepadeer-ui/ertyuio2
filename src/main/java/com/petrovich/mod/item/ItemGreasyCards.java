@@ -61,7 +61,7 @@ public class ItemGreasyCards extends Item {
             }
             playerIn.sendMessage(new TextComponentTranslation("message.unclepetrovich.card_draw", label));
             worldIn.playSound(null, playerIn.posX, playerIn.posY, playerIn.posZ,
-                    SoundEvents.ITEM_BOOK_PAGE_TURN, SoundCategory.PLAYERS, 1.0F, 1.0F);
+                    SoundEvents.UI_BUTTON_CLICK, SoundCategory.PLAYERS, 1.0F, 1.2F);
             playerIn.getCooldownTracker().setCooldown(this, 60);
         }
         return new ActionResult<>(EnumActionResult.SUCCESS, stack);
